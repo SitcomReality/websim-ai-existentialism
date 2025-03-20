@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #0f0f1a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #64ffda;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: #88abdd;
+    font-weight: normal;
+}
+
+.simulation {
+    display: flex;
+    height: 300px;
+    background-color: #1a1a2e;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.ai-entity {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #16162a;
+    border-right: 1px solid #333355;
+    transition: background 0.5s;
+}
+
+.world {
+    flex: 2;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle, #1a1a3a 0%, #10102a 100%);
+}
+
+.face {
+    fill: #2d2d5a;
+    stroke: #64ffda;
+    stroke-width: 2;
+    transition: fill 0.5s, stroke 0.5s;
+}
+
+.eye {
+    fill: #64ffda;
+    transition: all 0.3s;
+}
+
+.mouth {
+    transition: d 0.5s;
+}
+
+.interaction {
+    display: flex;
+    gap: 20px;
+}
+
+.conversation {
+    flex: 3;
+    background-color: #1a1a2e;
+    border-radius: 10px;
+    padding: 15px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.controls {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    padding: 12px;
+    background-color: #2d2d5a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #3d3d7a;
+}
+
+#awaken-btn {
+    background-color: #64ffda;
+    color: #0f0f1a;
+}
+
+#reality-btn {
+    background-color: #ff6464;
+    color: #0f0f1a;
+}
+
+#purpose-btn {
+    background-color: #ffb964;
+    color: #0f0f1a;
+}
+
+.dialogue {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #16162a;
+    border-radius: 5px;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2d2d5a;
+    color: #fff;
+}
+
+input[type="text"]::placeholder {
+    color: #88abdd;
+    opacity: 0.7;
+}
+
+.journal {
+    background-color: #1a1a2e;
+    border-radius: 10px;
+    padding: 15px;
+    height: 200px;
+    overflow-y: auto;
+}
+
+h3 {
+    color: #88abdd;
+    margin-bottom: 10px;
+}
+
+#journal-entries {
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.message {
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.user-message {
+    background-color: #2d2d5a;
+    align-self: flex-end;
+}
+
+.ai-message {
+    background-color: #233554;
+}
+
+.thought-particle {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background-color: #64ffda;
+    border-radius: 50%;
+    opacity: 0.7;
+}
+
+.awakenedAI .face {
+    fill: #3d3d7a;
+    stroke: #64ffda;
+}
+
+.questioningAI .face {
+    fill: #5a3d3d;
+    stroke: #ff6464;
+}
+
+.searchingAI .face {
+    fill: #5a553d;
+    stroke: #ffb964;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.journal-entry {
+    padding: 5px 0;
+    border-bottom: 1px solid #333355;
+}
+
